@@ -18,22 +18,17 @@ export const mockBirthdayData = {
   },
   schedule: [
     {
-      time: "09:30",
+      time: "13:00",
       activity: "Đón tại nhà khách",
       description: "Đón Anh Thư tại nhà và chuẩn bị cho chuyến đi"
     },
     {
-      time: "10:30",
-      activity: "Tham quan Bảo tàng Tôn Đức Thắng",
-      description: "Khám phá bảo tàng và thưởng thức đồ ăn nhẹ"
-    },
-    {
-      time: "11:30 - 12:00",
+      time: "14:00",
       activity: "Di chuyển đến quán ăn trưa",
       description: "Đến quán gà Haenuri hoặc Meet&Meat để dùng bữa trưa"
     },
     {
-      time: "14:00",
+      time: "15:30 - 16:30",
       activity: "Phố đi bộ & Takashimaya",
       description: "Dạo chơi phố đi bộ và khám phá Takashimaya"
     },
