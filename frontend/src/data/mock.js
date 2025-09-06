@@ -57,7 +57,8 @@ export const mockBirthdayData = {
     name: "Khởi điểm từ nhà khách",
     address: "Địa chỉ sẽ được thông báo riêng",
     description: "Một ngày trọn vẹn khám phá thành phố với nhiều điểm đến thú vị",
-    capacity: 2
+    capacity: 2,
+    googleMapsQuery: "Bảo tàng Tôn Đức Thắng, Thành phố Hồ Chí Minh"
   },
   thankYou: {
     message: "Sinh nhật của mình sẽ trở nên ý nghĩa hơn rất nhiều với sự hiện diện của bạn Anh Thư. Cảm ơn bạn đã luôn là người bạn tuyệt vời bên cạnh mình. Mình rất mong chờ được chia sẻ những khoảnh khắc đẹp trong ngày đặc biệt này!"
