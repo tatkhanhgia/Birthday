@@ -206,10 +206,13 @@ const BirthdayInvitation = () => {
           <div className="flex justify-center">
             <Card className="bg-white/70 backdrop-blur-sm border-purple-200 p-8">
               <p className="text-lg font-medium text-gray-800 mb-2">
-                Rất mong được gặp bạn,
+                Với tình cảm,
               </p>
               <p className="text-2xl font-bold bg-gradient-to-r from-purple-500 to-indigo-500 bg-clip-text text-transparent">
                 {mockBirthdayData.celebrant.name}
+              </p>
+              <p className="text-sm text-gray-600 mt-2">
+                💜 Gửi tặng {mockBirthdayData.invitee.shortName} thân yêu
               </p>
             </Card>
           </div>
