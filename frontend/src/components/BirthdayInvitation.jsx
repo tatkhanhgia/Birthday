@@ -112,7 +112,7 @@ const BirthdayInvitation = () => {
                 <Clock className="mx-auto text-indigo-500 mb-4" size={48} />
                 <h3 className="text-2xl font-semibold text-gray-800 mb-4">Thời gian</h3>
                 <p className="text-xl text-gray-600 mb-2">{mockBirthdayData.event.time}</p>
-                <p className="text-lg text-gray-500">Cả ngày</p>
+                <p className="text-lg text-gray-500">Chiều & Tối</p>
               </CardContent>
             </Card>
           </div>
