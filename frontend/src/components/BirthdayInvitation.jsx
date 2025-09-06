@@ -161,7 +161,7 @@ const BirthdayInvitation = () => {
       <section id="location" className="py-20 px-4">
         <div className="max-w-4xl mx-auto">
           <h2 className="text-4xl font-bold text-center text-gray-800 mb-16">
-            Địa điểm tổ chức
+            Thông tin chuyến đi
           </h2>
           
           <Card className="bg-white/70 backdrop-blur-sm border-purple-200 overflow-hidden">
