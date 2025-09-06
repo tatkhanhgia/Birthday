@@ -63,12 +63,16 @@ const BirthdayInvitation = () => {
             🎉 SINH NHẬT 🎉
           </h1>
           
-          <h2 className="text-5xl font-bold bg-gradient-to-r from-indigo-500 to-purple-500 bg-clip-text text-transparent mb-8">
+          <h2 className="text-5xl font-bold bg-gradient-to-r from-indigo-500 to-purple-500 bg-clip-text text-transparent mb-4">
             {mockBirthdayData.celebrant.name}
           </h2>
           
-          <div className="text-3xl font-semibold text-purple-600 mb-8">
+          <div className="text-3xl font-semibold text-purple-600 mb-4">
             Tuổi {mockBirthdayData.celebrant.age}
+          </div>
+
+          <div className="text-2xl font-medium text-gray-700 mb-8 bg-white/50 backdrop-blur-sm rounded-full px-6 py-2 inline-block">
+            Dành tặng: {mockBirthdayData.invitee.name}
           </div>
           
           <p className="text-xl text-gray-600 mb-8 max-w-2xl mx-auto leading-relaxed">
