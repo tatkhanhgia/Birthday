@@ -184,7 +184,7 @@ const BirthdayInvitation = () => {
                 </div>
                 <div className="bg-gradient-to-br from-purple-100 to-indigo-100 rounded-lg p-8 text-center">
                   <Users className="mx-auto text-purple-500 mb-4" size={48} />
-                  <h4 className="text-xl font-semibold text-gray-800 mb-2">Số lượng khách</h4>
+                  <h4 className="text-xl font-semibold text-gray-800 mb-2">Số người tham gia</h4>
                   <p className="text-lg text-gray-600">{mockBirthdayData.venue.capacity} người</p>
                 </div>
               </div>
