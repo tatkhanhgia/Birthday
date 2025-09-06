@@ -1,56 +1,65 @@
 export const mockBirthdayData = {
   celebrant: {
-    name: "Minh Anh",
-    fullName: "Nguyễn Minh Anh",
+    name: "Khánh Gia",
+    fullName: "Khánh Gia",
     age: 25
+  },
+  invitee: {
+    name: "Châu Trần Anh Thư",
+    shortName: "Anh Thư"
   },
   event: {
     date: "20 tháng 10, 2024",
     day: "Chủ Nhật",
-    time: "18:00"
+    time: "09:30"
   },
   invitation: {
-    message: "Tôi rất vui mừng được mời bạn đến tham dự bữa tiệc sinh nhật của tôi. Hãy cùng nhau tạo nên những kỷ niệm đẹp và chia sẻ niềm vui trong ngày đặc biệt này nhé!"
+    message: "Mình rất vui mừng được mời bạn Anh Thư tham gia cùng mình trong ngày sinh nhật đặc biệt này. Chúng ta sẽ có một ngày thật vui và đầy kỷ niệm cùng nhau!"
   },
   schedule: [
     {
-      time: "18:00",
-      activity: "Đón khách",
-      description: "Chào đón bạn bè và gia đình, check-in và nhận quà lưu niệm"
+      time: "09:30",
+      activity: "Đón tại nhà khách",
+      description: "Đón Anh Thư tại nhà và chuẩn bị cho chuyến đi"
     },
     {
-      time: "18:30",
-      activity: "Thổi nến sinh nhật",
-      description: "Nghi lễ thổi nến và cắt bánh sinh nhật cùng mọi người"
+      time: "10:30",
+      activity: "Tham quan Bảo tàng Tôn Đức Thắng",
+      description: "Khám phá bảo tàng và thưởng thức đồ ăn nhẹ"
+    },
+    {
+      time: "11:30 - 12:00",
+      activity: "Di chuyển đến quán ăn trưa",
+      description: "Đến quán gà Haenuri hoặc Meet&Meat để dùng bữa trưa"
+    },
+    {
+      time: "14:00",
+      activity: "Phố đi bộ & Takashimaya",
+      description: "Dạo chơi phố đi bộ và khám phá Takashimaya"
+    },
+    {
+      time: "16:30",
+      activity: "Quán Phạm Nghiêm Trai",
+      description: "Thưởng thức đồ uống và món ăn nhẹ tại quán"
     },
     {
       time: "19:00",
-      activity: "Buffet dinner",
-      description: "Thưởng thức các món ăn ngon và đồ uống đa dạng"
+      activity: "BigBro/Chachamue",
+      description: "Tiếp tục buổi tối tại BigBro hoặc Chachamue"
     },
     {
-      time: "20:00",
-      activity: "Games & Karaoke",
-      description: "Tham gia các trò chơi vui nhộn và karaoke cùng bạn bè"
-    },
-    {
-      time: "21:30",
-      activity: "Chụp ảnh kỷ niệm",
-      description: "Chụp ảnh lưu niệm và trao đổi liên lạc với mọi người"
-    },
-    {
-      time: "22:00",
-      activity: "Kết thúc",
-      description: "Cảm ơn sự hiện diện và tiễn khách"
+      time: "20:30",
+      activity: "Di chuyển về nhà",
+      description: "Kết thúc ngày vui và về nhà an toàn"
     }
   ],
   venue: {
-    name: "Nhà hàng Purple Garden",
-    address: "456 Đường Lê Lợi, Quận 1, TP. Hồ Chí Minh",
-    description: "Không gian ấm cúng, trang trí đẹp mắt với tone màu tím lãng mạn",
-    capacity: 50
+    name: "Khởi điểm từ nhà khách",
+    address: "Địa chỉ sẽ được thông báo riêng",
+    description: "Một ngày trọn vẹn khám phá thành phố với nhiều điểm đến thú vị",
+    capacity: 2
   },
   thankYou: {
-    message: "Sinh nhật là dịp để tôi nhìn lại một năm đã qua và cảm ơn những người bạn tuyệt vời như bạn. Sự hiện diện của bạn sẽ làm cho ngày sinh nhật này trở nên ý nghĩa và vui vẻ hơn rất nhiều. Cảm ơn bạn đã luôn bên cạnh tôi!"
+    message: "Sinh nhật của mình sẽ trở nên ý nghĩa hơn rất nhiều với sự hiện diện của bạn Anh Thư. Cảm ơn bạn đã luôn là người bạn tuyệt vời bên cạnh mình. Mình rất mong chờ được chia sẻ những khoảnh khắc đẹp trong ngày đặc biệt này!"
   }
 };
