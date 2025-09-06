@@ -50,7 +50,7 @@ export const mockBirthdayData = {
     {
       time: "20:30",
       activity: "Di chuyển về nhà",
-      description: "Kết thúc ngày vui và về nhà an toàn"
+      description: "Kết thúc ngày vui vẻ và về nhà an toàn"
     }
   ],
   venue: {
