@@ -123,7 +123,7 @@ const BirthdayInvitation = () => {
       <section id="schedule" className="py-20 px-4 bg-white/30">
         <div className="max-w-4xl mx-auto">
           <h2 className="text-4xl font-bold text-center text-gray-800 mb-16">
-            Chương trình
+            Lịch trình trong ngày
           </h2>
           
           <div className="space-y-8">
