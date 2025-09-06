@@ -110,9 +110,9 @@ const BirthdayInvitation = () => {
             <Card className="transform hover:scale-105 transition-all duration-300 bg-white/70 backdrop-blur-sm border-purple-200">
               <CardContent className="p-8 text-center">
                 <Clock className="mx-auto text-indigo-500 mb-4" size={48} />
-                <h3 className="text-2xl font-semibold text-gray-800 mb-4">Thời gian bắt đầu</h3>
+                <h3 className="text-2xl font-semibold text-gray-800 mb-4">Thời gian</h3>
                 <p className="text-xl text-gray-600 mb-2">{mockBirthdayData.event.time}</p>
-                <p className="text-lg text-gray-500">Sáng</p>
+                <p className="text-lg text-gray-500">Cả ngày</p>
               </CardContent>
             </Card>
           </div>
