@@ -33,17 +33,17 @@ export const mockBirthdayData = {
       description: "Dạo chơi phố đi bộ và khám phá Takashimaya"
     },
     {
-      time: "16:30",
+      time: "17:30",
       activity: "Quán Phạm Nghiêm Trai",
       description: "Thưởng thức đồ uống và món ăn nhẹ tại quán"
     },
     {
       time: "19:00",
-      activity: "BigBro/Chachamue",
-      description: "Tiếp tục buổi tối tại BigBro hoặc Chachamue"
+      activity: "BigBro/Chachamue & Phố đi bộ",
+      description: "Tiếp tục buổi tối tại BigBro hoặc Chachamue và dạo phố đi bộ"
     },
     {
-      time: "20:30",
+      time: "21:00 - 21:30",
       activity: "Di chuyển về nhà",
       description: "Kết thúc ngày vui vẻ và về nhà an toàn"
     }
