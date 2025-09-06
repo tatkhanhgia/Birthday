@@ -178,7 +178,10 @@ const BirthdayInvitation = () => {
                   <p className="text-gray-500 mb-6">
                     {mockBirthdayData.venue.description}
                   </p>
-                  <Button className="bg-gradient-to-r from-indigo-500 to-purple-500 hover:from-indigo-600 hover:to-purple-600 text-white px-6 py-2 rounded-full">
+                  <Button 
+                    onClick={() => window.open(`https://www.google.com/maps/search/${encodeURIComponent(mockBirthdayData.venue.googleMapsQuery)}`, '_blank')}
+                    className="bg-gradient-to-r from-indigo-500 to-purple-500 hover:from-indigo-600 hover:to-purple-600 text-white px-6 py-2 rounded-full transform hover:scale-105 transition-all duration-300"
+                  >
                     Xem bản đồ
                   </Button>
                 </div>
