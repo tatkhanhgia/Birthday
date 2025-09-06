@@ -16,7 +16,7 @@ body {
   min-height: 100vh;
 }
 
-/* Custom scrollbar */
+/* Custom scrollbar with purple theme */
 ::-webkit-scrollbar {
   width: 8px;
 }
@@ -26,12 +26,12 @@ body {
 }
 
 ::-webkit-scrollbar-thumb {
-  background: linear-gradient(to bottom, #f43f5e, #ec4899);
+  background: linear-gradient(to bottom, #8b5cf6, #7c3aed);
   border-radius: 4px;
 }
 
 ::-webkit-scrollbar-thumb:hover {
-  background: linear-gradient(to bottom, #e11d48, #db2777);
+  background: linear-gradient(to bottom, #7c3aed, #6d28d9);
 }
 
 /* Smooth animations */
@@ -53,20 +53,32 @@ body {
   animation: float 3s ease-in-out infinite;
 }
 
-/* Floating hearts */
-@keyframes floatUp {
+/* Confetti animation */
+@keyframes confetti {
   0% {
-    transform: translateY(100vh) rotate(0deg);
+    transform: translateY(-100px) rotate(0deg);
     opacity: 0;
   }
   10% {
     opacity: 1;
   }
+  50% {
+    transform: translateY(50vh) rotate(180deg);
+  }
   90% {
     opacity: 1;
   }
   100% {
-    transform: translateY(-100px) rotate(360deg);
+    transform: translateY(100vh) rotate(360deg);
     opacity: 0;
   }
+}
+
+/* Purple gradient backgrounds */
+.purple-gradient {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+}
+
+.purple-gradient-light {
+  background: linear-gradient(135deg, #e0c3fc 0%, #9bb5ff 100%);
 }

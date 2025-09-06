@@ -82,8 +82,8 @@ code {
     }
 }
 
-/* Custom animations */
-@keyframes gradient-shift {
+/* Custom animations with purple theme */
+@keyframes gradient-shift-purple {
   0%, 100% {
     background-position: 0% 50%;
   }
@@ -92,12 +92,33 @@ code {
   }
 }
 
-.animate-gradient {
-  background-size: 200% 200%;
-  animation: gradient-shift 4s ease infinite;
+.animate-gradient-purple {
+  background: linear-gradient(-45deg, #667eea, #764ba2, #8b5cf6, #a855f7);
+  background-size: 400% 400%;
+  animation: gradient-shift-purple 4s ease infinite;
 }
 
 /* Smooth scroll behavior */
 html {
   scroll-behavior: smooth;
+}
+
+/* Party-themed animations */
+@keyframes party-bounce {
+  0%, 20%, 53%, 80%, 100% {
+    transform: translate3d(0,0,0);
+  }
+  40%, 43% {
+    transform: translate3d(0, -15px, 0);
+  }
+  70% {
+    transform: translate3d(0, -7px, 0);
+  }
+  90% {
+    transform: translate3d(0,-2px,0);
+  }
+}
+
+.animate-party-bounce {
+  animation: party-bounce 2s ease-in-out infinite;
 }

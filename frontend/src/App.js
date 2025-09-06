@@ -1,7 +1,7 @@
 import React from "react";
 import "./App.css";
 import { BrowserRouter, Routes, Route } from "react-router-dom";
-import WeddingInvitation from "./components/WeddingInvitation";
+import BirthdayInvitation from "./components/BirthdayInvitation";
 import { Toaster } from "./components/ui/toaster";
 
 function App() {
@@ -9,7 +9,7 @@ function App() {
     <div className="App">
       <BrowserRouter>
         <Routes>
-          <Route path="/" element={<WeddingInvitation />} />
+          <Route path="/" element={<BirthdayInvitation />} />
         </Routes>
         <Toaster />
       </BrowserRouter>
