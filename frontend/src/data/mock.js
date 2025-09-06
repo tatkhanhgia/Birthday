@@ -39,8 +39,8 @@ export const mockBirthdayData = {
     },
     {
       time: "19:00",
-      activity: "BigBro/Chachamue & Phố đi bộ",
-      description: "Tiếp tục buổi tối tại BigBro hoặc Chachamue và dạo phố đi bộ"
+      activity: "BigBro/Chachamue/Partea & Phố đi bộ",
+      description: "Tiếp tục buổi tối tại BigBro, Chachamue hoặc Partea và dạo phố đi bộ"
     },
     {
       time: "21:00 - 21:30",
