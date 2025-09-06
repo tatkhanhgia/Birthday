@@ -11,7 +11,7 @@ export const mockBirthdayData = {
   event: {
     date: "07 tháng 09, 2025",
     day: "Chủ Nhật",
-    time: "13:00 - 20:30"
+    time: "13:00 - 21:30"
   },
   invitation: {
     message: "Mình rất vui mừng được mời bạn Anh Thư tham gia cùng mình trong ngày sinh nhật đặc biệt này. Chúng ta sẽ có một ngày thật vui và đầy kỷ niệm cùng nhau!"
